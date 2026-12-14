@@ -5,28 +5,27 @@ export default {
         "full-stack web dev",
         "web3 dev",
         "mobile dev",
-        "UI/UX design",
+        "ui/ux design",
         "graphic design",
     ],
     interests: [
-        "solana",
-        "open source",
+        "devops",
         "cybersec",
+        "open source",
     ],
     ongoingProjects: [
-        "Remixers (Turbin3 capstone project)",
-        "Byplaces (Superteam Turkey Ideathon winner project)",
-        "SolVault (Encode Solana Bootcamp final project)",
-        "Funcy (Rise In Advanced Solana Bootcamp final project)",
-        "FiveSwap (Encode Expert Solidity Bootcamp final project)",
-        "KubYemek (Computer Engineering senior design project)",
+        "Minik Ankara",
+        "Idlecut",
+        "Plink",
+        "OSMN.dev Platform",
     ],
     trivia: {
         preferredBrowser: "firefox",
         preferredPackageManager: "pnpm",
+        preferredCodingModel: "fable",
         lovesLinuxButUsesMacbook: true,
     },
 };
 
-// THE FUTURE IS NOW.
+// LET'S MAKE THAT HAPPEN.
 ```
